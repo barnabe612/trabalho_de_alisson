@@ -1,0 +1,13 @@
+Fulano;12345678;fulanodetal@gmail.com
+Mari;12345678;fulano@gmail.com
+M;12345678;oero@gmail.com
+& C:/Users/MARIAMARIANAMANDU/AppData/Local/Programs/Python/Python313/python.exe c:/Users/MARIAMARIANAMANDU/Desktop/trabalho_de_alisson/main.py;& C:/Users/MARIAMARIANAMANDU/AppData/Local/Programs/Python/Python313/python.exe c:/Users/MARIAMARIANAMANDU/Desktop/trabalho_de_alisson/main.py;a
+Mari;12345678;fulano@gmail.com
+Mari;12345678;fulano@gmail.com
+Fernando Six Seven;fer676767;x_fernandoshaolin_x@bol.com.br
+Fernamdo Six Seven;fernam6767;xxfernamdomeiasetixx@bol.com.br
+hermione;12345678;hermione@gmail.com
+Mitocondria& C:/Users/MARIAMARIANAMANDU/AppData/Local/Programs/Python/Python313/python.exe c:/Users/MARIAMARIANAMANDU/Desktop/trabalho_de_alisson/cadastro_projeto.py;& C:/Users/MARIAMARIANAMANDU/AppData/Local/Programs/Python/Python313/python.exe c:/Users/MARIAMARIANAMANDU/Desktop/trabalho_de_alisson/cadastro_projeto.py;& C:/Users/MARIAMARIANAMANDU/AppData/Local/Programs/Python/Python313/python.exe c:/Users/MARIAMARIANAMANDU/Desktop/trabalho_de_alisson/cadastro_projeto.py
+Mitocondriazinha Filha;mito1234;mitocondriafilha@.com
+hermes;12345678;hermes@gmail.com
+Fernamdo Six Games Seven Da Silva;fernam6767;xxfernamdin6767xx@kade.com

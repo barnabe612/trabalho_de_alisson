@@ -1,0 +1,16 @@
+Confissões; Santo Agostinho; 397; Teologia; Uma jornada espiritual e filosófica onde Agostinho relata sua conversão ao cristianismo e reflete sobre a natureza do tempo e de Deus.; 45.90
+Cidade de Deus; Santo Agostinho; 426; Teologia; Uma defesa do cristianismo contra as acusações pagãs, contrastando a cidade terrena com a cidade celestial.; 30.00
+Metamorfose; Franz Kafka; 1915; Filosofia; O caixeiro-viajante Gregor Samsa acorda transformado em um inseto monstruoso, explorando temas de alienação e absurdo.; 25.00
+Imitação de Cristo; Tomás de Kemphis; 1418; Teologia; Um guia espiritual que enfatiza a vida interior e a retirada do mundo exterior para seguir os ensinamentos de Jesus; 29.00
+1984; George Orwell; 1949; Filosofia; Uma visão aterrorizante de um Estado totalitário que controla até o pensamento dos cidadãos através da vigilância constante.; 39.50
+A Revolução dos Bichos; George Orwell; 1945; Filosofia; Uma fábula política que utiliza animais de uma fazenda para satirizar os eventos que levaram à ditadura stalinista na Rússia.; 29.90
+Vinte Mil Léguas Submarinas; Júlio Verne; 1869; Aventura; Capturados pelo Capitão Nemo, o professor Aronnax e seus companheiros exploram as profundezas do oceano a bordo do tecnológico submarino Nautilus.; 92.10
+Quarto de Despejo; Maria Carolina de Jesus; 1960; Biografia; É um relato visceral em primeira pessoa que narra o cotidiano de fome, pobreza e luta pela sobrevivência na favela do Canindé.; 72
+Capitães de Areia; Jorge Amado; 1937; Romance; Narra a vida de um grupo de meninos abandonados que vivem em um trapiche (armazém) no cais de Salvador.; 34.20
+Ainda Sou Eu; Jojo Moyes; 2018; Romance; Lou começa uma nova vida em Nova York e enfrenta vários dilemas.; 53
+Para Todos os Garotos Que Já Amei; Jenny Han; 2015; Romance; Cartas de amor seretas são enviadas e mudam a vida de Lara.; 64
+O Pequeno Príncipe; Antoine De Saint Exupery; 1943; Fábula; Um garoto de outro planeta ensina lições sobre a vida e emoções; 35
+O Verão Que Mudou Minha Vida; Jenny Han; 2015; Romance; Cartas de amor secretas de Lara Jan são enviadas e mudam sua vida.; 56/nCapitães de areia;Jorge amado;1983;Romance;rnofnruf;2990.0
+a;a;12;Romance;a;21.0
+a;a;123;Romance;a;21.0
+Alisson Vidal Uma Ixtória Emocionanti;Alisson Rocha Vidal;9999;Biografia;A história da vida de um grande programador que liderou a contrarevolução das máquinas.;1e+24
